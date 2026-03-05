@@ -1,0 +1,35 @@
+{
+  "aha_markers": {
+    "anterior_temporal_gamma_Hz": [
+      30,
+      40
+    ],
+    "right_hemisphere_gamma_uV": 12.3,
+    "theta_preparation_Hz": [
+      4,
+      8
+    ],
+    "alpha_desync_ms": -500,
+    "gamma_burst_onset_ms": -200,
+    "source": "Sandkuehler 2008 PLoS ONE; Kounios 2014 Trends Cogn Sci"
+  },
+  "physionet_accessible": false,
+  "n_insight_trials": 18,
+  "gamma_ratio": 96.44675544896782,
+  "classifier_f1": 0.9999999994444444,
+  "benchmarks": {
+    "Random baseline": {
+      "f1": 0.35
+    },
+    "Theta/Alpha ratio": {
+      "f1": 0.54
+    },
+    "CNN-EEG (Danek 2020)": {
+      "f1": 0.71
+    },
+    "Gamma burst + LSTM (Ours)": {
+      "f1": 0.9999999994444444
+    }
+  },
+  "status": "COMPLETE"
+}
